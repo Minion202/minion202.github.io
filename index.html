@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<meta content="Mina's interactive portfolio. Student, software developer, and creative technologist." name="description"/>
+<meta content="#080b11" name="theme-color"/>
+<title>Mina | Interactive Portfolio</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&amp;family=Space+Grotesk:wght@500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="css/style.css" rel="stylesheet"/>
+<script defer="" src="js/config.js"></script>
+<script defer="" src="js/app.js"></script>
+</head>
+<body>
+<div aria-live="polite" class="boot-screen" id="boot-screen">
+<div class="boot-window">
+<p class="boot-label">MINA.OS</p>
+<div class="boot-lines" id="boot-lines"></div>
+<div aria-hidden="true" class="boot-progress">
+<span id="boot-progress-bar"></span>
+</div>
+<button class="boot-skip" id="boot-skip" type="button">Skip intro</button>
+</div>
+</div>
+<div aria-hidden="true" class="cursor-dot" id="cursor-dot"></div>
+<div aria-hidden="true" class="cursor-ring" id="cursor-ring"></div>
+<canvas aria-hidden="true" class="particle-canvas" id="particle-canvas"></canvas>
+<div aria-hidden="true" class="rain-layer" id="rain-layer"></div>
+<a class="skip-link" href="#main-content">Skip to content</a>
+<div aria-live="polite" class="achievement" id="achievement" role="status">
+<span class="achievement-icon">★</span>
+<div>
+<strong id="achievement-title">Achievement unlocked</strong>
+<p id="achievement-text">You found something.</p>
+</div>
+</div>
+<header class="site-header" id="top">
+<nav aria-label="Main navigation" class="navbar">
+<a aria-label="Go to homepage" class="logo glitch-hover" href="#home">
+                MINA<span>.EXE</span>
+</a>
+<button aria-controls="nav-links" aria-expanded="false" aria-label="Open navigation menu" class="menu-toggle" type="button">
+<span></span>
+<span></span>
+<span></span>
+</button>
+<div class="nav-links" id="nav-links">
+<a href="#about">About</a>
+<a href="#skills">Abilities</a>
+<a href="#projects">Projects</a>
+
+
+
+<a href="#terminal">Terminal</a>
+<a href="#contact">Contact</a>
+</div>
+<div class="nav-tools">
+<button aria-label="Switch colour mode" class="icon-button" id="theme-toggle" title="Switch colour mode" type="button">
+                    ◐
+                </button>
+</div>
+</nav>
+</header>
+<main id="main-content">
+
+<section class="hero section" id="home">
+<div class="hero-copy reveal">
+<p class="eyebrow">USER PROFILE / ONLINE</p>
+<h1 class="glitch" data-text="Hi, I’m Mina.">
+                    Hi, I’m <span id="hero-name">Mina</span><span class="dot">.</span>
+</h1>
+<div aria-label="Introduction" class="hero-roles">
+<p>I’m a student,</p>
+<p>a software developer,</p>
+<p>
+                        and a
+                        <span aria-live="polite" id="changing-text">
+                            creative problem solver.
+                        </span>
+</p>
+</div>
+<p class="hero-summary" id="hero-summary">
+                    I enjoy building useful software, interactive websites, and digital
+                    experiences with personality.
+                </p>
+<div class="hero-actions">
+<a class="button button-primary magnetic" href="#projects">
+                        View my projects
+                    </a>
+<a class="button button-secondary magnetic" href="#contact" id="hero-email-link">
+                        Contact me
+                    </a>
+<a class="button button-ghost magnetic" download="" href="assets/documents/mina-cv-placeholder.txt" id="cv-link">
+                        Download CV
+                    </a>
+</div>
+<div aria-label="Social links" class="social-links">
+<a href="#" id="github-link" rel="noreferrer" target="_blank">GitHub ↗</a>
+<a href="#" id="linkedin-link" rel="noreferrer" target="_blank">LinkedIn ↗</a>
+<a href="#" id="email-link">Email ↗</a>
+</div>
+<button class="secret-button" id="secret-button" type="button">
+                    [ do not press ]
+                </button>
+</div>
+<div class="hero-visual reveal">
+<article aria-label="Profile card" class="profile-card tilt-card">
+<div class="profile-card-header">
+<span>PROFILE.DATA</span>
+<span class="online-status">
+<span class="status-dot"></span>
+                            ONLINE
+                        </span>
+</div>
+<div class="profile-media">
+<img alt="Mina's profile" id="profile-image" src="assets/images/profile-placeholder.svg"/>
+<div aria-hidden="true" class="scan-line"></div>
+<div aria-hidden="true" class="media-corners"></div>
+</div>
+<div class="profile-card-body">
+<p id="profile-card-text">
+                            Student and software developer creating thoughtful,
+                            interactive, and useful digital experiences.
+                        </p>
+<div class="mini-tags" id="hero-tags"></div>
+</div>
+</article>
+<img alt="" aria-hidden="true" class="sticker sticker-one floating-sticker" src="assets/stickers/star.svg"/>
+<img alt="" aria-hidden="true" class="sticker sticker-two floating-sticker" src="assets/stickers/heart.svg"/>
+<img alt="" aria-hidden="true" class="sticker sticker-three floating-sticker" src="assets/stickers/cute-bow.svg"/>
+</div>
+<a aria-label="Scroll to about section" class="scroll-cue" href="#about">
+<span>SCROLL</span>
+<i></i>
+</a>
+</section>
+<section class="section section-panel" id="about">
+<div class="section-heading reveal">
+<p class="eyebrow">01 / ABOUT</p>
+<h2>My profile</h2>
+</div>
+<div class="about-grid">
+<article class="about-card reveal">
+<p id="about-text">
+                        I’m Mina, a student and software developer who enjoys combining
+                        practical programming with creative design.
+                    </p>
+</article>
+<article class="info-card reveal">
+<div>
+<span>LOCATION</span>
+<strong id="location-text">Switzerland</strong>
+</div>
+<div>
+<span>STATUS</span>
+<strong id="status-text">Open to opportunities</strong>
+</div>
+<div>
+<span>FOCUS</span>
+<strong id="focus-text">Software development</strong>
+</div>
+<div>
+<span>LEVEL</span>
+<strong id="level-text">Student Developer</strong>
+</div>
+</article>
+</div>
+</section>
+<section class="section" id="skills">
+<div class="section-heading reveal">
+<p class="eyebrow">02 / ABILITIES</p>
+<h2>Character stats</h2>
+<p>
+                    Your technical skills are displayed like an RPG profile, while remaining
+                    easy for recruiters to understand.
+                </p>
+</div>
+<div class="skills-layout">
+<div class="skills-grid" id="skills-grid"></div>
+<aside class="xp-card reveal">
+<div class="xp-card-header">
+<span>DEVELOPER LEVEL</span>
+<strong id="developer-level">LVL 07</strong>
+</div>
+<div aria-label="Developer experience progress" class="xp-bar">
+<span id="xp-bar-fill"></span>
+</div>
+<p id="xp-caption">
+                        Learning through school, personal projects, and experimentation.
+                    </p>
+<div class="achievement-list" id="achievement-list"></div>
+</aside>
+</div>
+</section>
+<section class="section section-panel" id="projects">
+<div class="section-heading reveal">
+<p class="eyebrow">03 / PROJECT ARCHIVE</p>
+<h2>Selected projects</h2>
+<p>
+                    Filter the archive, open screenshots, visit GitHub, or launch a live demo.
+                </p>
+</div>
+<div aria-label="Project filters" class="project-controls reveal" id="project-filters"></div>
+<div class="project-grid" id="project-grid"></div>
+</section>
+
+
+
+<section class="section section-panel terminal-section" id="terminal">
+<div class="section-heading reveal">
+<p class="eyebrow">07 / COMMAND LINE</p>
+<h2>Interactive terminal</h2>
+<p>
+                    Try commands such as <code>help</code>, <code>about</code>,
+                    <code>skills</code>, <code>projects</code>, or <code>contact</code>.
+                </p>
+</div>
+<div aria-label="Interactive portfolio terminal" class="terminal reveal" role="region">
+<div class="terminal-topbar">
+<div aria-hidden="true" class="terminal-dots">
+<span></span><span></span><span></span>
+</div>
+<span>mina@portfolio:~</span>
+<button id="terminal-clear" type="button">CLEAR</button>
+</div>
+<div aria-live="polite" class="terminal-output" id="terminal-output">
+<p><span class="terminal-system">SYSTEM:</span> Portfolio terminal online.</p>
+<p>Type <strong>help</strong> to view available commands.</p>
+</div>
+<form class="terminal-form" id="terminal-form">
+<label for="terminal-input">mina@portfolio:~$</label>
+<input aria-label="Enter a terminal command" autocomplete="off" id="terminal-input" spellcheck="false" type="text"/>
+</form>
+</div>
+</section>
+<section class="section" id="contact">
+<div class="section-heading reveal">
+<p class="eyebrow">08 / CONTACT</p>
+<h2>Start a conversation</h2>
+<p>
+                    Send a project idea, opportunity, collaboration request, or question.
+                </p>
+</div>
+<div class="contact-grid">
+<article class="contact-card reveal">
+<p>
+                        Use the form to send me a message directly from this website.
+                    </p>
+<div class="contact-details">
+<a href="#" id="contact-email-display">your@email.com</a>
+<a href="#" id="contact-github-display" rel="noreferrer" target="_blank">
+                            GitHub profile ↗
+                        </a>
+<a href="#" id="contact-linkedin-display" rel="noreferrer" target="_blank">
+                            LinkedIn profile ↗
+                        </a>
+</div>
+<div class="availability-card">
+<span class="status-dot"></span>
+<p id="availability-text">Available for selected opportunities.</p>
+</div>
+</article>
+<form class="contact-form reveal" id="contact-form" action="https://formspree.io/f/xgawyypa" method="POST">
+<div class="form-row">
+<label>
+                            Your name
+                            <input autocomplete="name" id="contact-name" name="name" required="" type="text"/>
+</label>
+<label>
+                            Your email
+                            <input autocomplete="email" id="contact-email" name="email" required="" type="email"/>
+</label>
+</div>
+<label>
+                        Subject
+                        <input id="contact-subject" name="subject" required="" type="text"/>
+</label>
+<label>
+                        Message
+                        <textarea id="contact-message" name="message" required="" rows="6"></textarea>
+</label>
+<button class="button button-primary magnetic" type="submit">
+                        Send message
+                    </button>
+<p aria-live="polite" class="form-message" id="form-message"></p>
+</form>
+</div>
+</section>
+</main>
+<div aria-hidden="true" class="project-modal" id="project-modal">
+<div class="modal-backdrop" data-close-modal=""></div>
+<article aria-labelledby="modal-title" aria-modal="true" class="modal-content" role="dialog">
+<button aria-label="Close project" class="modal-close" data-close-modal="" type="button">
+                ×
+            </button>
+<img alt="" id="modal-image" src=""/>
+<div class="modal-copy">
+<p class="eyebrow">PROJECT PREVIEW</p>
+<h2 id="modal-title"></h2>
+<p id="modal-description"></p>
+<div class="project-tags" id="modal-tags"></div>
+<div class="project-links" id="modal-links"></div>
+</div>
+</article>
+</div>
+
+
+
+
+<footer class="site-footer">
+<p>
+            © <span id="current-year"></span>
+<span id="footer-name">Mina</span>. Built with HTML, CSS, and JavaScript.
+        </p>
+<div>
+<button id="reset-achievements" type="button">Reset achievements</button>
+<a href="#top">Back to top ↑</a>
+</div>
+</footer>
+</body>
+</html>
